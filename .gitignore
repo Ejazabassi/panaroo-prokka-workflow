@@ -22,7 +22,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-
+fasta_genomes/
+gff3_genomes/
+gff_genomes/
 
 
 
