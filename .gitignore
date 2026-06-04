@@ -1,0 +1,28 @@
+nano .gitignore 
+
+# Large output folders
+prokka_output/
+results/results_panaroo/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+
+# Accidental empty file
+--
+
+# Conda/environment cache
+__pycache__/
+*.pyc
+
+# Hidden system files
+.DS_Store
+Thumbs.db
+
+
+
+
+
